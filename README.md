@@ -38,11 +38,12 @@ const jalix = {
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🐝 Opifex Kovan</h3>
+      <h3><a href="https://github.com/jalixreal/opifex-kovan">🐝 Opifex Kovan</a></h3>
       <p>Centralized desktop orchestration & management hub for controlling projects, bots, and workflows across the Opifex ecosystem.</p>
       <p>
         <code>JavaScript</code> <code>TypeScript</code> <code>Electron</code> <code>SQL</code>
       </p>
+      <p><a href="https://github.com/jalixreal/opifex-kovan">View Repository →</a></p>
     </td>
   </tr>
 </table>
