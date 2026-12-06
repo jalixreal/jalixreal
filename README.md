@@ -10,7 +10,7 @@
 
 ---
 
-### `// about.ts`
+## About Me
 
 ```ts
 const jalix = {
@@ -26,7 +26,7 @@ const jalix = {
 
 ---
 
-### `// featured_projects`
+## Featured Projects
 
 <table>
   <tr>
@@ -49,7 +49,7 @@ const jalix = {
 
 ---
 
-### `// tech_stack`
+## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,py,electron,postgres,nodejs,git,vscode&theme=dark" alt="Tech Stack" />
@@ -57,7 +57,7 @@ const jalix = {
 
 ---
 
-### `// connect`
+## Connect
 
 <div align="center">
   <a href="https://discord.com/users/622578183606108161"><img src="https://img.shields.io/badge/Discord-0f0c29?style=for-the-badge&logo=discord&logoColor=A78BFA" alt="Discord" /></a>
