@@ -59,11 +59,9 @@ const jalix = {
 
 ### `// connect`
 
-<!-- Replace # with your own links -->
 <div align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Website-0f0c29?style=for-the-badge&logo=vercel&logoColor=A78BFA" alt="Website" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0f0c29?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0f0c29?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email" /></a>
+  <a href="https://discord.com/users/622578183606108161"><img src="https://img.shields.io/badge/Discord-0f0c29?style=for-the-badge&logo=discord&logoColor=A78BFA" alt="Discord" /></a>
+  <a href="https://instagram.com/jalixreal"><img src="https://img.shields.io/badge/Instagram-0f0c29?style=for-the-badge&logo=instagram&logoColor=A78BFA" alt="Instagram" /></a>
 </div>
 
 <br />
