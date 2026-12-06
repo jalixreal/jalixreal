@@ -1,65 +1,71 @@
 <div align="center">
 
-# Hi, I'm jalixreal 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:6d28d9&height=200&section=header&text=Jalix&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%40%20Opifex%20Technologies&descAlignY=58&descSize=18&animation=fadeIn" alt="Jalix Header" />
 
-**Full Stack Developer @ Opifex Technologies**  
-Building modern web & desktop applications with JavaScript, TypeScript, Python, Electron & SQL.
-
-`Antalya, Turkey` · [English](#-about-me) · [Türkçe](#-hakkımda)
+<a href="https://github.com/jalixreal">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Opifex+%26+Opifex+Kovan;JavaScript+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Electron+%C2%B7+SQL;Crafting+fast+web+%26+desktop+experiences" alt="Typing SVG" />
+</a>
 
 </div>
 
 ---
 
-## 🌐 About Me
+### `// about.ts`
 
-I'm a Full Stack Developer at **Opifex Technologies**, focused on building fast, reliable web applications, cross-platform desktop software, and scalable backend systems.
-
-- 🔭 Currently building **Opifex** and **Opifex Kovan**
-- 🛠️ Core stack: **JavaScript**, **TypeScript**, **Python**, **Electron**, **SQL**
-- 🎯 Interested in desktop app architecture, developer tools, automation, and clean UI/UX
-
-### 🚀 Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **Opifex** | Core flagship software ecosystem built under Opifex Technologies. | `TypeScript` `Electron` `SQL` |
-| **Opifex Kovan** | Centralized management & orchestration platform for projects and bots in the Opifex ecosystem. | `JavaScript` `TypeScript` `Electron` `SQL` |
-
----
-
-## 🇹🇷 Hakkımda
-
-**Opifex Technologies** bünyesinde çalışan bir Full Stack Geliştiriciyim. Modern web uygulamaları, çapraz platform masaüstü yazılımları ve ölçeklenebilir backend sistemleri geliştiriyorum.
-
-- 🔭 Şu anda **Opifex** ve **Opifex Kovan** üzerinde çalışıyorum
-- 🛠️ Ana teknolojilerim: **JavaScript**, **TypeScript**, **Python**, **Electron**, **SQL**
-- 🎯 İlgi alanlarım: masaüstü uygulama mimarisi, geliştirici araçları, otomasyon ve temiz arayüz tasarımı
-
-### 🚀 Öne Çıkan Projeler
-
-| Proje | Açıklama | Teknolojiler |
-| :--- | :--- | :--- |
-| **Opifex** | Opifex Technologies çatısı altında geliştirilen ana yazılım ekosistemi. | `TypeScript` `Electron` `SQL` |
-| **Opifex Kovan** | Opifex ekosistemindeki proje ve botları tek merkezden yöneten masaüstü yönetim platformu. | `JavaScript` `TypeScript` `Electron` `SQL` |
+```ts
+const jalix = {
+  role: "Full Stack Developer",
+  company: "Opifex Technologies",
+  location: "Antalya, Turkey",
+  languages: ["JavaScript", "TypeScript", "Python", "SQL"],
+  platforms: ["Electron", "Web", "Desktop"],
+  building: ["Opifex", "Opifex Kovan"],
+  focus: "Clean architecture, developer tools & high-craft desktop apps",
+} as const;
+```
 
 ---
 
-## 🧰 Tech Stack / Teknolojiler
+### `// featured_projects`
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ Opifex</h3>
+      <p>Core flagship software ecosystem engineered under <strong>Opifex Technologies</strong>, built for speed, modularity, and a sharp user experience.</p>
+      <p>
+        <code>TypeScript</code> <code>Electron</code> <code>SQL</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐝 Opifex Kovan</h3>
+      <p>Centralized desktop orchestration & management hub for controlling projects, bots, and workflows across the Opifex ecosystem.</p>
+      <p>
+        <code>JavaScript</code> <code>TypeScript</code> <code>Electron</code> <code>SQL</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📫 Contact / İletişim
+### `// tech_stack`
 
-<!-- Kendi linklerini aşağıdaki # yerlerine ekleyebilirsin -->
-- 🌐 **Website:** [your-website.com](#)
-- 💼 **LinkedIn:** [linkedin.com/in/your-profile](#)
-- 📧 **Email:** [you@example.com](mailto:you@example.com)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,electron,postgres,nodejs,git,vscode&theme=dark" alt="Tech Stack" />
+</div>
+
+---
+
+### `// connect`
+
+<!-- Replace # with your own links -->
+<div align="center">
+  <a href="#"><img src="https://img.shields.io/badge/Website-0f0c29?style=for-the-badge&logo=vercel&logoColor=A78BFA" alt="Website" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0f0c29?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" /></a>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0f0c29?style=for-the-badge&logo=gmail&logoColor=A78BFA" alt="Email" /></a>
+</div>
+
+<br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:302b63,100:0f0c29&height=100&section=footer" alt="Footer" />
